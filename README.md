@@ -1,18 +1,19 @@
-## Getting Started
+## Sistema de lanchonete em Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Sistema simples de gerenciamento de lanchonete, feito em Java para praticar orientação a objetos.
 
-## Folder Structure
+## Sobre o projeto
 
-The workspace contains two folders by default, where:
+Projeto desenvolvido acompanhando o tutorial [Sistema de Lanchonete em Java](https://youtube.com/playlist?list=PLPAvKzk_ynNiXkN-jaud-d1CO6WVZeRuQ&si=Ns981ZVi3a9y_9vY)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Funcionalidades 
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Como executar
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+1. Tenha o JDK instalado
+2. Clone o repositório: `git clone https://github.com/luaferreiraalves/sistema-lanchonete-java`
+3. Compile e execute a classe `Main` pelo VS Code
 
-## Dependency Management
+## Tecnologias
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Java
